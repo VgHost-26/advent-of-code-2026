@@ -1,0 +1,11 @@
+{
+  "year": 2026,
+  "total_days": 12,
+  "languages": [
+    "python",
+    "go"
+  ],
+  "default_language": "go",
+  "commit_prefix": "wip:",
+  "skip_bench_on_wip": true
+}

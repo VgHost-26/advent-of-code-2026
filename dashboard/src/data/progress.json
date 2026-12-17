@@ -1,0 +1,26 @@
+{
+  "1": {
+    "day": 1,
+    "status": "completed",
+    "languages": [
+      "go"
+    ],
+    "solutions": {
+      "go": {
+        "content": "package main\n\n// % unsolved\n\nimport (\n\taoc \"aoc\"\n\t\"fmt\"\n\t\"os\"\n\t\"strings\"\n)\n\ntype Parsed []string\n\nfunc parse(data string) Parsed {\n\t// TODO: adjust based on input type\n\treturn strings.Split(strings.TrimRight(data, \"\\n\"), \"\\n\")\n}\n\n// % start\nfunc part1(p Parsed) int {\n\t// TODO: solve part 1\n\t_ = p\n\treturn 0\n}\n// % end\n\n// % start\nfunc part2(p Parsed) int {\n\t// TODO: solve part 2\n\t_ = p\n\treturn 0\n}\n// % end\n\n// Paste the task's sample between the backticks, then run the binary with\n// no args (F5) to get sample answers; leave empty for the real input.\n// Any flag (--bench, --input, ...) always goes to the real input.\nconst example = \"\"\n\nfunc main() {\n\tif example != \"\" && len(os.Args) == 1 {\n\t\tfmt.Println(\"Solving with pasted example\")\n\t\tparsed := parse(example)\n\t\tfmt.Println(\"Part 1:\", part1(parsed))\n\t\tfmt.Println(\"Part 2:\", part2(parsed))\n\t\treturn\n\t}\n\taoc.RunDay(os.Args, \"inputs/day01.txt\", parse, part1, part2)\n}\n",
+        "highlight_ranges": [
+          [
+            19,
+            24
+          ],
+          [
+            27,
+            32
+          ]
+        ],
+        "completed": false
+      }
+    },
+    "title": "Dusty Shed"
+  }
+}

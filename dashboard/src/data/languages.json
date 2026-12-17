@@ -1,0 +1,16 @@
+[
+  {
+    "id": "python",
+    "label": "py",
+    "ext": "py",
+    "highlight": "python",
+    "filename": "solution.py"
+  },
+  {
+    "id": "go",
+    "label": "go",
+    "ext": "go",
+    "highlight": "go",
+    "filename": "solution.go"
+  }
+]
